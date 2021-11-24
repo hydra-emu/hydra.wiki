@@ -3,20 +3,20 @@ Every emulator needs to publicly inherit from Emulator class found in /include/e
 Assuming your emulator core is finished, you need to override the following functions:
 
 ## emulator.h
-### Public:
+### Public
 - `GetScreenData()`
 - `HandleKeyDown()`
 - `HandleKeyUp()`
 - `LoadFromFile()`
 
-### Private:
+### Private
  - `start_normal()`
  - `start_debug()`
  - `reset_normal()`
  - `reset_skip()`
  - `update()`
  
-### Optional private:
+### Optional private
  - `v_log_state()`
  - `print()`
 
