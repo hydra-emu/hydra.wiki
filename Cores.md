@@ -1,6 +1,6 @@
 # List of cores that implement the hydra core API
 
-*Note: :star: indicates a preference. :construction: indicates a core that is not ready for production use*
+*:star: indicates a preference. :construction: indicates a core that is not ready for production use*
 
 **Gameboy/Gameboy Color**
 - [SkyEmu](https://github.com/hydra-emu/SkyEmu) :star: 
